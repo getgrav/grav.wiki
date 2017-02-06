@@ -1,5 +1,3 @@
-# GSoC Ideas List
-
 This is a list of ideas for Google Summer of Code (application underway). Feel free to create an issue if you have any interesting ideas on how to improve Grav so that we can incorporate it in this list.
 
 - [ ] Development of initial API layer for Grav 
