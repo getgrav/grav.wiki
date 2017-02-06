@@ -2,6 +2,8 @@ This is a list of ideas for Google Summer of Code (application underway). Feel f
 
 - [ ] Development of initial API layer for Grav 
 
+- [ ] Help with Grav 2.0 development initiatives (full API, built on Slim framework, etc)
+
 - [ ] Ajax-ifying portions of the Admin plugin
 
 - [ ] Performance enhancements for large sites ( > 1000 pages) #343
