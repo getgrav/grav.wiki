@@ -1,4 +1,4 @@
-## Writing your proposal
+# Writing your proposal
 
 To be considered, a GSoC application must have a written proposal submitted to
 https://summerofcode.withgoogle.com.
@@ -45,7 +45,7 @@ Please use a succinct title that describes your proposal. **Do not include the w
 Also, please use your full real name in your GSoC portal profile, so that it
 appears in the proposal list.
 
-## Development Details
+## Your Development Information
 
 In your project proposal let us know about your programming experience.  Don't
 worry if you don't know much about Grav CMS. We will teach you what you need to know.
@@ -65,7 +65,7 @@ worry if you don't know much about Grav CMS. We will teach you what you need to 
 * Have you ever used git or another version control system?
 
 
-## Your Project Proposal
+## Your Project Details
 
 Answer the following questions in your proposal:
 
