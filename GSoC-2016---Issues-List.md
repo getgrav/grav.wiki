@@ -1,8 +1,8 @@
 This is a list of ideas for Google Summer of Code (application underway). Feel free to create an issue if you have any interesting ideas on how to improve Grav so that we can incorporate it in this list.
 
-- [ ] Development of initial API layer for Grav 
+- [ ] Development of initial API layer for Grav (REST / GraphQL) 
 
-- [ ] Help with Grav 2.0 development initiatives (full API, built on Slim framework, etc)
+- [ ] Help with Grav 2.0 development initiatives (Full GraphQL API, built on Slim framework, etc)
 
 - [ ] Ajax-ifying portions of the Admin plugin
 
@@ -26,5 +26,10 @@ This is a list of ideas for Google Summer of Code (application underway). Feel f
 
 - [ ] Implement an advanced query language to replace existing collection configuration
 
+- [ ] Create a database plugin that would provide a layer to store any kind of data in a database (SQL [mysql, postgres,sqlite] and eventually noSQL as well?)
+
+- [ ] Official Docker image
+
+- [ ] AMP plugin
 
 
