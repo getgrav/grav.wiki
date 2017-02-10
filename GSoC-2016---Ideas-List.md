@@ -32,4 +32,5 @@ This is a list of ideas for Google Summer of Code (application underway). Feel f
 
 - [ ] AMP plugin
 
+- [ ] 2-factor authentication (especially useful for admin plugin)
 
