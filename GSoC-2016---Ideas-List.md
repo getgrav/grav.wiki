@@ -34,3 +34,5 @@ This is a list of ideas for Google Summer of Code (application underway). Feel f
 
 - [ ] 2-factor authentication (especially useful for admin plugin)
 
+- [ ] Support for translation manager functionality.  This will allow the management of custom language strings.  Perhaps with an option to integrate with crowdin.com.  This could be a standalone plugin or part of the admin plugin.
+
